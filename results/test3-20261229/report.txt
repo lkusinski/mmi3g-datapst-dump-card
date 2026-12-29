@@ -1,0 +1,113 @@
+==== App connect report
+Thu Jan 01 00:04:00 UTC 1970
+software: HN+R_EU_AU_K0942_4
+start file: ours, Audi's copy: 3702683410 3682
+-- start.log
+[start] App connect wrapper v1
+[start] start with App connect (failed before: 0)
+-- aa.conf
+autostart=1
+wireless=1
+
+/mnt/efs-system/mmi3gplus:
+total 982
+drwxrwxrwx  2 root      root            120 Jan 01 00:04 appconnect
+drwxrwxrwx  2 root      root             40 Jan 01 00:04 bin
+-rwxr-xr-x  1 root      root           4666 Jan 01 00:03 bundles.properties
+-rw-rw-rw-  1 root      root              2 Jan 01 00:03 enabled
+-rwxr-xr-x  1 root      root         496074 Jan 01 00:03 mmi3gplus.jar
+
+/mnt/mediadisk/mmi3gplus/aa:
+total 2090
+drwxrwxrwx  3 root      root           1024 Jan 01 00:03 .
+drwxrwxrwx  3 root      root           1024 Jan 01 00:04 ..
+-rwxr-xr-x  1 root      root          24788 Dec 28  2026 aa-bt
+-rwxr-xr-x  1 root      root          25440 Dec 28  2026 aa-chip
+-rwxr-xr-x  1 root      root         415480 Dec 28  2026 aa-hu
+-rwxr-xr-x  1 root      root          10248 Dec 28  2026 aa-mic
+-rwxr-xr-x  1 root      root          12120 Dec 28  2026 aa-sound
+-rwxr-xr-x  1 root      root           7757 Dec 28  2026 aa-start.sh
+-rwxr-xr-x  1 root      root           4044 Dec 28  2026 aakeys
+-rwxr-xr-x  1 root      root           4759 Dec 28  2026 blank25.mp4
+drwxrwxrwx  3 root      root           1024 Jan 01 00:04 certs
+-rwxr-xr-x  1 root      root           5336 Dec 28  2026 lmshow
+-rwxr-xr-x  1 root      root         554124 Dec 28  2026 pages.bin
+/mnt/nav/db/pkgdb/S       256896    256896         0     100%  /SDS/           
+/dev/sdcard10t12        30516656      2608  30514048       1%  /mnt/sdcard10t12
+/dev/blk/file-4-iof            0         0         0     100%  /fs/avrcp0/     
+/dev/blk/ram-0-allo        12288       640     11648       6%  /fs/tmpfs/      
+/hbsystem/multicore         1072      1072         0     100%  /hbsystem/multic
+/dev/fs4p1                  8128       164      7963       3%  /mnt/phonedb    
+/dev/hd0t187.4           1044176     64347    979829       7%  /mnt/pv-cache/  
+/dev/hd0t187.3           2136596    145253   1991343       7%  /mnt/img-cache/ 
+/dev/hd0t187.2            176664     10891    165773       7%  /mnt/persistence
+/dev/hd0t187.1            168632     10993    157639       7%  /mnt/mmebackup1/
+/dev/hd0t78             19928616    682393  19246223       4%  /mnt/mediadisk/ 
+/dev/hd0t187             5245172   1148169   4097003      22%  /mnt/gracenode/ 
+/dev/hd0t77             28836624  28588920    247704     100%  /mnt/nav/       
+/dev/fs1p3                   960        63       896       7%  /mnt/hmisql     
+/dev/hd0t79              1068304    634911    433393      60%  /mnt/sss/       
+/dev/fs0p3                 29440      2840     26599      10%  /mnt/efs-persist
+/dev/fs0p2                 37632     37485       146     100%  /mnt/efs-system 
+/dev/fs0p1                 12032       165     11866       2%  /mnt/efs-extende
+/dev/sdcard10           30535680  30535680         0     100%                  
+/dev/hd0                58605120  58605120         0     100%                  
+/dev/cd0                       0         0         0     100%  (/fs/cd0/)      
+==== App connect report
+Thu Jan 01 00:03:15 UTC 1970
+software: HN+R_EU_AU_K0942_4
+start file: ours, Audi's copy: 3702683410 3682
+-- marker
+starting
+-- boot.ok
+ok
+-- start.log
+[start] App connect wrapper v1
+[start] start with App connect (failed before: 0)
+-- aa.conf
+autostart=1
+wireless=1
+
+/mnt/efs-system/mmi3gplus:
+total 982
+drwxrwxrwx  2 root      root            120 Jan 01 00:04 appconnect
+drwxrwxrwx  2 root      root             40 Jan 01 00:04 bin
+-rwxr-xr-x  1 root      root           4666 Jan 01 00:03 bundles.properties
+-rw-rw-rw-  1 root      root              2 Jan 01 00:03 enabled
+-rwxr-xr-x  1 root      root         496074 Jan 01 00:03 mmi3gplus.jar
+
+/mnt/mediadisk/mmi3gplus/aa:
+total 2090
+drwxrwxrwx  3 root      root           1024 Jan 01 00:03 .
+drwxrwxrwx  3 root      root           1024 Jan 01 00:04 ..
+-rwxr-xr-x  1 root      root          24788 Dec 28  2026 aa-bt
+-rwxr-xr-x  1 root      root          25440 Dec 28  2026 aa-chip
+-rwxr-xr-x  1 root      root         415480 Dec 28  2026 aa-hu
+-rwxr-xr-x  1 root      root          10248 Dec 28  2026 aa-mic
+-rwxr-xr-x  1 root      root          12120 Dec 28  2026 aa-sound
+-rwxr-xr-x  1 root      root           7757 Dec 28  2026 aa-start.sh
+-rwxr-xr-x  1 root      root           4044 Dec 28  2026 aakeys
+-rwxr-xr-x  1 root      root           4759 Dec 28  2026 blank25.mp4
+drwxrwxrwx  3 root      root           1024 Jan 01 00:04 certs
+-rwxr-xr-x  1 root      root           5336 Dec 28  2026 lmshow
+-rwxr-xr-x  1 root      root         554124 Dec 28  2026 pages.bin
+/mnt/nav/db/pkgdb/S       256896    256896         0     100%  /SDS/           
+/dev/sdcard10t12        30516656      2784  30513872       1%  /mnt/sdcard10t12
+/dev/blk/ram-0-allo        12288       640     11648       6%  /fs/tmpfs/      
+/hbsystem/multicore         1072      1072         0     100%  /hbsystem/multic
+/dev/fs4p1                  8128       164      7963       3%  /mnt/phonedb    
+/dev/hd0t187.4           1044176     64347    979829       7%  /mnt/pv-cache/  
+/dev/hd0t187.3           2136596    145256   1991340       7%  /mnt/img-cache/ 
+/dev/hd0t187.2            176664     10891    165773       7%  /mnt/persistence
+/dev/hd0t187.1            168632     10993    157639       7%  /mnt/mmebackup1/
+/dev/hd0t78             19928616    682393  19246223       4%  /mnt/mediadisk/ 
+/dev/hd0t187             5245172   1148169   4097003      22%  /mnt/gracenode/ 
+/dev/hd0t77             28836624  28588920    247704     100%  /mnt/nav/       
+/dev/fs1p3                   960        63       896       7%  /mnt/hmisql     
+/dev/hd0t79              1068304    634911    433393      60%  /mnt/sss/       
+/dev/fs0p3                 29440      2815     26624      10%  /mnt/efs-persist
+/dev/fs0p2                 37632     36988       643      99%  /mnt/efs-system 
+/dev/fs0p1                 12032       165     11866       2%  /mnt/efs-extende
+/dev/sdcard10           30535680  30535680         0     100%                  
+/dev/hd0                58605120  58605120         0     100%                  
+/dev/cd0                       0         0         0     100%  (/fs/cd0/)      
