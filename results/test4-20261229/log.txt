@@ -1,0 +1,13 @@
+
+==== App connect install card
+software: HN+R_EU_AU_K0942_4, card made for: HN+R K0942
+menu software: 518341705 28149423
+putting the menu files together
+aamake: mmi3gplus.jar, 496074 bytes
+aamake: bundles.properties, 4666 bytes
+RESULT: INSTALLED: restart the MMI
+
+==== App connect install card
+software: HN+R_EU_AU_K0942_4, card made for: HN+R K0942
+menu software: 518341705 28149423
+RESULT: ALREADY INSTALLED, nothing changed
