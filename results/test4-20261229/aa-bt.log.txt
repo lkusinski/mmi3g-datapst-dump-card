@@ -1,0 +1,164 @@
+   0 s  MMI clock 00:03:48 at 0 s of this log
+   0 s  Wi-Fi details taken from the MMI itself
+   0 s  service number changed in memory
+   0 s  listening for requests: BSS_GAP_ERROR_NONE
+   0 s  RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+   0 s  waiting for the car's list of Bluetooth services before opening BTHS
+   0 s  got: RESP AABT:3 BSS_GAP_SupportedServicesGet enable_list={ BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_FALSE } service_list={ 'A2DP_SOURCE', 'A2DP_SINK', 'AVRCP', 'OPP', 'SDAP', 'SPPCRD', 'SPPCRD_TERM', 'DUNGW', 'DUN', 'AHA', 'AUDIOPP', 'DID', 'BTHS', 'FBUS_RFCOMM', 'FBUS_L2CAP', 'HFPGW', 'HSP', 'IrMC', 'SAP', 'MAP', 'PANU' } error=BSS_GAP_ERROR_NONE
+   0 s  Bluetooth services (RESULT: list): RESP AABT:3 BSS_GAP_SupportedServicesGet enable_list={ BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_TRUE, BSS_GAP_TRUE, BSS_GAP_FALSE, BSS_GAP_FALSE } service_list={ 'A2DP_SOURCE', 'A2DP_SINK', 'AVRCP', 'OPP', 'SDAP', 'SPPCRD', 'SPPCRD_TERM', 'DUNGW', 'DUN', 'AHA', 'AUDIOPP', 'DID', 'BTHS', 'FBUS_RFCOMM', 'FBUS_L2CAP', 'HFPGW', 'HSP', 'IrMC', 'SAP', 'MAP', 'PANU' } error=BSS_GAP_ERROR_NONE
+   0 s  BTHS is switched on in this car
+   0 s  opening the other name (BTHS) now, for the first knock
+   0 s  sending: CALL AABT:4 BSS_BTHS_Open ;
+   0 s  got: RESP AABT:4 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+   0 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+   0 s  trying to open it again in 20 s (the phone knocks only once it is open)
+  20 s  opening the other name (BTHS) again, try 1
+  20 s  sending: CALL AABT:5 BSS_BTHS_Open ;
+  20 s  got: RESP AABT:5 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+  20 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+  20 s  trying to open it again in 20 s (the phone knocks only once it is open)
+  40 s  opening the other name (BTHS) again, try 2
+  40 s  sending: CALL AABT:6 BSS_BTHS_Open ;
+  40 s  got: RESP AABT:6 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+  40 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+  40 s  trying to open it again in 20 s (the phone knocks only once it is open)
+  60 s  opening the other name (BTHS) again, try 3
+  60 s  sending: CALL AABT:7 BSS_BTHS_Open ;
+  61 s  got: RESP AABT:7 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+  61 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+  61 s  trying to open it again in 20 s (the phone knocks only once it is open)
+  81 s  opening the other name (BTHS) again, try 4
+  81 s  sending: CALL AABT:8 BSS_BTHS_Open ;
+  81 s  got: RESP AABT:8 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+  81 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+  81 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 101 s  opening the other name (BTHS) again, try 5
+ 101 s  sending: CALL AABT:9 BSS_BTHS_Open ;
+ 101 s  got: RESP AABT:9 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 101 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 101 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 121 s  opening the other name (BTHS) again, try 6
+ 121 s  sending: CALL AABT:10 BSS_BTHS_Open ;
+ 121 s  got: RESP AABT:10 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 121 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 121 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 141 s  opening the other name (BTHS) again, try 7
+ 141 s  sending: CALL AABT:11 BSS_BTHS_Open ;
+ 141 s  got: RESP AABT:11 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 141 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 141 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 161 s  opening the other name (BTHS) again, try 8
+ 161 s  sending: CALL AABT:12 BSS_BTHS_Open ;
+ 161 s  got: RESP AABT:12 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 161 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 161 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 181 s  opening the other name (BTHS) again, try 9
+ 181 s  sending: CALL AABT:13 BSS_BTHS_Open ;
+ 181 s  got: RESP AABT:13 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 181 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 181 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 201 s  opening the other name (BTHS) again, try 10
+ 201 s  sending: CALL AABT:14 BSS_BTHS_Open ;
+ 201 s  got: RESP AABT:14 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 201 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 201 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 221 s  opening the other name (BTHS) again, try 11
+ 221 s  sending: CALL AABT:15 BSS_BTHS_Open ;
+ 221 s  got: RESP AABT:15 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 221 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 221 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 241 s  opening the other name (BTHS) again, try 12
+ 241 s  sending: CALL AABT:16 BSS_BTHS_Open ;
+ 241 s  got: RESP AABT:16 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 241 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 241 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 261 s  opening the other name (BTHS) again, try 13
+ 261 s  sending: CALL AABT:17 BSS_BTHS_Open ;
+ 261 s  got: RESP AABT:17 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 261 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 261 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 281 s  opening the other name (BTHS) again, try 14
+ 281 s  sending: CALL AABT:18 BSS_BTHS_Open ;
+ 281 s  got: RESP AABT:18 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 281 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 281 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 301 s  opening the other name (BTHS) again, try 15
+ 301 s  sending: CALL AABT:19 BSS_BTHS_Open ;
+ 301 s  got: RESP AABT:19 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 301 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 301 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 321 s  opening the other name (BTHS) again, try 16
+ 321 s  sending: CALL AABT:20 BSS_BTHS_Open ;
+ 321 s  got: RESP AABT:20 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 321 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 321 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 342 s  opening the other name (BTHS) again, try 17
+ 342 s  sending: CALL AABT:21 BSS_BTHS_Open ;
+ 342 s  got: RESP AABT:21 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 342 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 342 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 362 s  opening the other name (BTHS) again, try 18
+ 362 s  sending: CALL AABT:22 BSS_BTHS_Open ;
+ 362 s  got: RESP AABT:22 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 362 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 362 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 382 s  opening the other name (BTHS) again, try 19
+ 382 s  sending: CALL AABT:23 BSS_BTHS_Open ;
+ 382 s  got: RESP AABT:23 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 382 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 382 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 402 s  opening the other name (BTHS) again, try 20
+ 402 s  sending: CALL AABT:24 BSS_BTHS_Open ;
+ 402 s  got: RESP AABT:24 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 402 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 402 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 423 s  opening the other name (BTHS) again, try 21
+ 423 s  sending: CALL AABT:25 BSS_BTHS_Open ;
+ 423 s  got: RESP AABT:25 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 423 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 423 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 443 s  opening the other name (BTHS) again, try 22
+ 443 s  sending: CALL AABT:26 BSS_BTHS_Open ;
+ 443 s  got: RESP AABT:26 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 443 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 443 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 463 s  opening the other name (BTHS) again, try 23
+ 463 s  sending: CALL AABT:27 BSS_BTHS_Open ;
+ 463 s  got: RESP AABT:27 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 463 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 463 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 483 s  opening the other name (BTHS) again, try 24
+ 483 s  sending: CALL AABT:28 BSS_BTHS_Open ;
+ 483 s  got: RESP AABT:28 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 483 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 483 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 503 s  opening the other name (BTHS) again, try 25
+ 503 s  sending: CALL AABT:29 BSS_BTHS_Open ;
+ 503 s  got: RESP AABT:29 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 503 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 503 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 523 s  opening the other name (BTHS) again, try 26
+ 523 s  sending: CALL AABT:30 BSS_BTHS_Open ;
+ 523 s  got: RESP AABT:30 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 523 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 523 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 543 s  opening the other name (BTHS) again, try 27
+ 543 s  sending: CALL AABT:31 BSS_BTHS_Open ;
+ 543 s  got: RESP AABT:31 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 543 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 543 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 563 s  opening the other name (BTHS) again, try 28
+ 563 s  sending: CALL AABT:32 BSS_BTHS_Open ;
+ 563 s  got: RESP AABT:32 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 563 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 563 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 583 s  opening the other name (BTHS) again, try 29
+ 583 s  sending: CALL AABT:33 BSS_BTHS_Open ;
+ 583 s  got: RESP AABT:33 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 583 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 583 s  trying to open it again in 20 s (the phone knocks only once it is open)
+ 603 s  opening the other name (BTHS) again, try 30
+ 603 s  sending: CALL AABT:34 BSS_BTHS_Open ;
+ 603 s  got: RESP AABT:34 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+ 603 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+ 603 s  RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
