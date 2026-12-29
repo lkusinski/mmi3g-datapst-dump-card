@@ -1,0 +1,15 @@
+   0 s  MMI clock 00:03:36 at 0 s of this log
+   0 s  Wi-Fi details taken from the MMI itself
+   0 s  service number changed in memory
+   0 s  listening for requests: BSS_GAP_ERROR_NONE
+   0 s  RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+   0 s  opening the other name (BTHS) now, for the first knock
+   0 s  sending: CALL AABT:3 BSS_BTHS_Open ;
+   0 s  got: RESP AABT:3 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+   0 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+   0 s  trying to open it again in 20 s (the phone knocks only once it is open)
+  22 s  opening the other name (BTHS) again, try 1
+  22 s  sending: CALL AABT:4 BSS_BTHS_Open ;
+  22 s  got: RESP AABT:4 BSS_BTHS_Open handle=0 error=BSS_BTHS_ERROR_DEFAULT
+  22 s  the other name (BTHS) does not open: BSS_BTHS_ERROR_DEFAULT
+  22 s  trying to open it again in 20 s (the phone knocks only once it is open)
