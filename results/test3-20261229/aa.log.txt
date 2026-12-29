@@ -1,0 +1,43 @@
+   0.000 navigation: asking for Android Auto 1.6, cluster service type 1 (image)
+   0.028 If you bought this software, you have been scammed. It is non-commercial and free for everyone.
+   0.031 MMI clock 00:00:29 at the start of this log
+   0.041 aa-hu 0.1 (native), cert /mnt/mediadisk/mmi3gplus/aa/certs/jvc, capture /fs/tmpfs/aa, loop 0
+   0.043 helpers: video -, speech -, system -, mic yes
+   0.054 film: 80 KB a picture
+   0.068 knob commands on 127.0.0.1:5300
+   4.121 head-unit certificate: C=JP, ST=Tokyo, L=Hachioji, O=JVC Kenwood, OU=01 (ready in 4.1 s)
+   4.299 screen: layer 90 ready
+   4.618 === session 1: waiting for the phone ===
+   4.622 USB: usbd_connect rc=0
+   4.623 USB insert bus 2 devno=1 1bc7:1003 class ff if 0
+   4.623 USB insert bus 2 devno=1 1bc7:1003 class ff if 1
+   4.624 USB insert bus 2 devno=1 1bc7:1003 class ff if 2
+   5.628 reversing camera off
+   5.647 Wi-Fi: waiting for the phone's call on port 5288
+  18.320 USB: waiting for the phone (10 s)
+  19.173 USB remove bus 2 devno=1
+  19.174 USB remove bus 2 devno=1
+  19.175 USB remove bus 2 devno=1
+  47.058 USB insert bus 2 devno=1 1bc7:1003 class ff if 0
+  47.091 USB insert bus 2 devno=1 1bc7:1003 class ff if 1
+  47.096 USB insert bus 2 devno=1 1bc7:1003 class ff if 2
+  47.060 load: the MMI's processor busy 74%, aa-hu 0% (last 41 s)
+  54.782 USB: waiting for the phone (20 s)
+  66.493 USB: waiting for the phone (30 s)
+  76.474 load: the MMI's processor busy 70%, aa-hu 0% (last 30 s)
+  89.144 USB: waiting for the phone (40 s)
+ 106.420 USB: waiting for the phone (50 s)
+ 106.523 load: the MMI's processor busy 91%, aa-hu 0% (last 30 s)
+ 118.306 USB: waiting for the phone (60 s)
+ 130.882 USB: waiting for the phone (10 s)
+ 136.573 load: the MMI's processor busy 45%, aa-hu 0% (last 30 s)
+ 142.580 USB: waiting for the phone (20 s)
+ 145.278 App connect: touchpad mode 9 -> 16
+ 146.313 App connect: press key 17
+ 147.426 App connect: press key 15
+ 148.820 App connect: press key 17
+ 150.446 App connect: press key 15
+ 151.346 screen: Audi's menu again
+ 154.300 USB: waiting for the phone (30 s)
+ 166.446 USB: waiting for the phone (40 s)
+ 166.687 load: the MMI's processor busy 48%, aa-hu 1% (last 30 s)
