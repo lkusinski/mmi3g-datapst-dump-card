@@ -1,0 +1,149 @@
+   0.000 navigation: asking for Android Auto 1.6, cluster service type 1 (image)
+   0.013 If you bought this software, you have been scammed. It is non-commercial and free for everyone.
+   0.017 MMI clock 00:00:29 at the start of this log
+   0.027 aa-hu 0.1 (native), cert /mnt/mediadisk/mmi3gplus/aa/certs/jvc, capture /fs/tmpfs/aa, loop 0
+   0.030 helpers: video -, speech -, system -, mic yes
+   0.039 film: 80 KB a picture
+   0.051 knob commands on 127.0.0.1:5300
+   4.079 head-unit certificate: C=JP, ST=Tokyo, L=Hachioji, O=JVC Kenwood, OU=01 (ready in 4.0 s)
+   4.242 screen: layer 90 ready
+   4.561 === session 1: waiting for the phone ===
+   4.568 USB: usbd_connect rc=0
+   4.568 USB insert bus 2 devno=1 1bc7:1003 class ff if 0
+   4.569 USB insert bus 2 devno=1 1bc7:1003 class ff if 1
+   4.569 USB insert bus 2 devno=1 1bc7:1003 class ff if 2
+   5.572 reversing camera off
+   5.583 Wi-Fi: waiting for the phone's call on port 5288
+  18.312 USB: waiting for the phone (10 s)
+  19.233 USB remove bus 2 devno=1
+  19.234 USB remove bus 2 devno=1
+  19.235 USB remove bus 2 devno=1
+  49.293 USB insert bus 2 devno=1 1bc7:1003 class ff if 0
+  49.333 USB insert bus 2 devno=1 1bc7:1003 class ff if 1
+  49.391 USB insert bus 2 devno=1 1bc7:1003 class ff if 2
+  49.294 load: the MMI's processor busy 74%, aa-hu 0% (last 41 s)
+  58.025 USB: waiting for the phone (20 s)
+  80.073 load: the MMI's processor busy 99%, aa-hu 0% (last 33 s)
+  81.926 USB: waiting for the phone (30 s)
+  90.272 App connect: touchpad mode 9 -> 16
+  92.218 App connect: press key 17
+  94.506 App connect: turn key 17 dir 0 clicks 1
+  95.052 App connect: turn key 17 dir 0 clicks 1
+  95.518 App connect: turn key 17 dir 1 clicks 1
+  95.715 App connect: turn key 17 dir 1 clicks 1
+  95.924 App connect: turn key 17 dir 1 clicks 1
+  95.964 App connect: turn key 17 dir 0 clicks 2
+  96.222 App connect: turn key 17 dir 0 clicks 1
+  96.238 App connect: turn key 17 dir 0 clicks 1
+  96.267 App connect: turn key 17 dir 0 clicks 1
+  96.291 App connect: turn key 17 dir 1 clicks 1
+  96.954 App connect: turn key 17 dir 1 clicks 1
+  97.515 App connect: turn key 17 dir 0 clicks 1
+  98.262 App connect: turn key 17 dir 0 clicks 1
+  99.286 App connect: turn key 17 dir 1 clicks 1
+  99.719 App connect: turn key 17 dir 1 clicks 1
+  99.988 App connect: turn key 17 dir 1 clicks 1
+ 100.241 USB: waiting for the phone (40 s)
+ 100.479 App connect: turn key 17 dir 0 clicks 1
+ 100.616 App connect: turn key 17 dir 0 clicks 1
+ 101.605 App connect: press key 17
+ 110.075 load: the MMI's processor busy 90%, aa-hu 2% (last 30 s)
+ 112.532 USB: waiting for the phone (50 s)
+ 123.887 USB: waiting for the phone (60 s)
+ 135.657 USB: waiting for the phone (10 s)
+ 140.142 load: the MMI's processor busy 31%, aa-hu 0% (last 30 s)
+ 147.074 USB: waiting for the phone (20 s)
+ 158.460 USB: waiting for the phone (30 s)
+ 169.857 USB: waiting for the phone (40 s)
+ 170.175 load: the MMI's processor busy 21%, aa-hu 0% (last 30 s)
+ 181.270 USB: waiting for the phone (50 s)
+ 192.919 USB: waiting for the phone (60 s)
+ 200.264 load: the MMI's processor busy 24%, aa-hu 0% (last 30 s)
+ 204.287 USB: waiting for the phone (10 s)
+ 215.593 USB: waiting for the phone (20 s)
+ 226.920 USB: waiting for the phone (30 s)
+ 230.346 load: the MMI's processor busy 18%, aa-hu 0% (last 30 s)
+ 238.284 USB: waiting for the phone (40 s)
+ 249.719 USB: waiting for the phone (50 s)
+ 260.351 load: the MMI's processor busy 20%, aa-hu 0% (last 30 s)
+ 261.067 USB: waiting for the phone (60 s)
+ 272.350 USB: waiting for the phone (10 s)
+ 283.681 USB: waiting for the phone (20 s)
+ 290.377 load: the MMI's processor busy 18%, aa-hu 0% (last 30 s)
+ 295.023 USB: waiting for the phone (30 s)
+ 306.279 USB: waiting for the phone (40 s)
+ 317.643 USB: waiting for the phone (50 s)
+ 320.447 load: the MMI's processor busy 19%, aa-hu 0% (last 30 s)
+ 328.954 USB: waiting for the phone (60 s)
+ 340.401 USB: waiting for the phone (10 s)
+ 350.489 load: the MMI's processor busy 20%, aa-hu 0% (last 30 s)
+ 351.726 USB: waiting for the phone (20 s)
+ 363.019 USB: waiting for the phone (30 s)
+ 374.304 USB: waiting for the phone (40 s)
+ 380.587 load: the MMI's processor busy 17%, aa-hu 0% (last 30 s)
+ 385.610 USB: waiting for the phone (50 s)
+ 396.900 USB: waiting for the phone (60 s)
+ 408.218 USB: waiting for the phone (10 s)
+ 410.687 load: the MMI's processor busy 18%, aa-hu 0% (last 30 s)
+ 419.542 USB: waiting for the phone (20 s)
+ 430.827 USB: waiting for the phone (30 s)
+ 440.689 load: the MMI's processor busy 17%, aa-hu 0% (last 30 s)
+ 442.128 USB: waiting for the phone (40 s)
+ 453.435 USB: waiting for the phone (50 s)
+ 464.724 USB: waiting for the phone (60 s)
+ 470.756 load: the MMI's processor busy 18%, aa-hu 0% (last 30 s)
+ 475.976 USB: waiting for the phone (10 s)
+ 487.267 USB: waiting for the phone (20 s)
+ 498.627 USB: waiting for the phone (30 s)
+ 500.780 load: the MMI's processor busy 18%, aa-hu 0% (last 30 s)
+ 510.040 USB: waiting for the phone (40 s)
+ 521.411 USB: waiting for the phone (50 s)
+ 531.066 load: the MMI's processor busy 27%, aa-hu 0% (last 30 s)
+ 531.069 reversing camera on
+ 531.178 App connect: touchpad mode 9 -> 16
+ 533.477 USB: waiting for the phone (60 s)
+ 544.811 USB: waiting for the phone (10 s)
+ 556.386 USB: waiting for the phone (20 s)
+ 561.134 load: the MMI's processor busy 29%, aa-hu 0% (last 30 s)
+ 567.762 USB: waiting for the phone (30 s)
+ 579.206 USB: waiting for the phone (40 s)
+ 590.748 USB: waiting for the phone (50 s)
+ 591.157 load: the MMI's processor busy 31%, aa-hu 0% (last 30 s)
+ 602.204 USB: waiting for the phone (60 s)
+ 606.130 reversing camera off
+ 606.238 App connect: touchpad mode 9 -> 16
+ 613.853 USB: waiting for the phone (10 s)
+ 621.177 load: the MMI's processor busy 29%, aa-hu 0% (last 30 s)
+ 625.294 USB: waiting for the phone (20 s)
+ 636.787 USB: waiting for the phone (30 s)
+ 648.196 USB: waiting for the phone (40 s)
+ 651.257 load: the MMI's processor busy 26%, aa-hu 0% (last 30 s)
+ 659.676 USB: waiting for the phone (50 s)
+ 671.124 USB: waiting for the phone (60 s)
+ 681.300 load: the MMI's processor busy 28%, aa-hu 0% (last 30 s)
+ 682.643 USB: waiting for the phone (10 s)
+ 689.927 App connect: press key 17
+ 691.234 App connect: turn key 17 dir 0 clicks 1
+ 691.387 App connect: turn key 17 dir 0 clicks 1
+ 692.394 App connect: press key 17
+ 694.202 USB: waiting for the phone (20 s)
+ 705.718 USB: waiting for the phone (30 s)
+ 711.384 load: the MMI's processor busy 28%, aa-hu 0% (last 30 s)
+ 717.288 USB: waiting for the phone (40 s)
+ 728.742 USB: waiting for the phone (50 s)
+ 739.063 App connect: turn key 16 dir 0 clicks 1
+ 739.064 App connect: turn key 16 dir 0 clicks 1
+ 740.302 App connect: turn key 16 dir 0 clicks 1
+ 740.305 USB: waiting for the phone (60 s)
+ 740.857 App connect: turn key 16 dir 0 clicks 1
+ 741.508 load: the MMI's processor busy 29%, aa-hu 0% (last 30 s)
+ 741.632 App connect: turn key 16 dir 0 clicks 1
+ 751.942 USB: waiting for the phone (10 s)
+ 758.383 App connect: turn key 16 dir 1 clicks 1
+ 763.516 USB: waiting for the phone (20 s)
+ 771.539 load: the MMI's processor busy 29%, aa-hu 0% (last 30 s)
+ 775.034 USB: waiting for the phone (30 s)
+ 786.479 USB: waiting for the phone (40 s)
+ 798.014 USB: waiting for the phone (50 s)
+ 801.632 load: the MMI's processor busy 31%, aa-hu 0% (last 30 s)
+ 810.857 USB: waiting for the phone (60 s)
