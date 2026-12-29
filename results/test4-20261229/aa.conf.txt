@@ -1,0 +1,2 @@
+autostart=1
+wireless=1
