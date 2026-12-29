@@ -1,0 +1,1 @@
+wireless: firewall rule set 20 s after the start
