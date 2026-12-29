@@ -1,0 +1,2 @@
+[start] App connect wrapper v1
+[start] start with App connect (failed before: 0)
