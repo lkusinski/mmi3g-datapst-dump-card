@@ -1,0 +1,218 @@
+00:00:16 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.0 film: 80 KB a picture
+00:00:34 aa-hu      3.7 screen: layer 90 ready
+00:00:34 aa-hu      3.9 === session 1: waiting for the phone ===
+00:00:35 aa-hu      4.9 reversing camera off
+00:00:14 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.0 film: 80 KB a picture
+00:00:32 aa-hu      3.7 screen: layer 90 ready
+00:00:33 aa-hu      3.9 === session 1: waiting for the phone ===
+00:00:34 aa-hu      4.9 reversing camera off
+00:17:21 aa-hu   1012.5 setting: wireless 1 (from the next MMI start)
+00:00:14 aa-start: the MMI started
+00:00:33 aa-hu      0.0 MMI clock 00:00:33 at the start of this log
+00:00:33 aa-hu      0.0 film: 80 KB a picture
+00:00:38 aa-hu      4.8 screen: layer 90 ready
+00:00:38 aa-hu      5.0 === session 1: waiting for the phone ===
+00:00:39 aa-hu      6.0 reversing camera off
+00:03:38 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:40 aa-start: announcing wireless Android Auto now
+00:03:40 aa-bt      0 MMI clock 00:03:40 at 0 s of this log
+00:03:40 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:14 aa-start: the MMI started
+00:00:31 aa-hu      0.0 MMI clock 00:00:31 at the start of this log
+00:00:31 aa-hu      0.0 film: 80 KB a picture
+00:00:36 aa-hu      4.8 screen: layer 90 ready
+00:00:36 aa-hu      5.0 === session 1: waiting for the phone ===
+00:00:37 aa-hu      6.0 reversing camera off
+00:03:43 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:44 aa-start: announcing wireless Android Auto now
+00:03:44 aa-bt      0 MMI clock 00:03:44 at 0 s of this log
+00:03:44 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:15 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.1 film: 80 KB a picture
+00:00:33 aa-hu      4.3 screen: layer 90 ready
+00:00:34 aa-hu      4.7 === session 1: waiting for the phone ===
+00:00:35 aa-hu      6.0 reversing camera off
+00:00:15 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:00:34 aa-hu      4.4 screen: layer 90 ready
+00:00:34 aa-hu      4.7 === session 1: waiting for the phone ===
+00:00:35 aa-hu      5.8 reversing camera off
+00:03:31 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:32 aa-start: announcing wireless Android Auto now
+00:03:32 aa-bt      0 MMI clock 00:03:32 at 0 s of this log
+00:03:32 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:06:40 aa-bt    188 service request failed: HFPGW
+00:06:49 aa-hu    379.8 screen: we were stuck for some seconds, Audi's menu was brought back
+00:06:49 aa-bt    197 service request failed: HFPGW
+00:06:51 aa-bt    199 service request failed: HFPGW
+00:00:14 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:00:34 aa-hu      4.3 screen: layer 90 ready
+00:00:34 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:35 aa-hu      5.7 reversing camera off
+00:03:43 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:44 aa-start: announcing wireless Android Auto now
+00:03:44 aa-bt      0 MMI clock 00:03:44 at 0 s of this log
+00:03:44 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:15 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:00:34 aa-hu      4.4 screen: layer 90 ready
+00:00:34 aa-hu      4.7 === session 1: waiting for the phone ===
+00:00:35 aa-hu      5.7 reversing camera off
+00:01:48 aa-hu     78.0 screen: we were stuck for some seconds, Audi's menu was brought back
+00:03:45 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:47 aa-start: announcing wireless Android Auto now
+00:03:47 aa-bt      0 MMI clock 00:03:47 at 0 s of this log
+00:03:47 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:29 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.0 film: 80 KB a picture
+00:00:34 aa-hu      4.3 screen: layer 90 ready
+00:00:35 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:36 aa-hu      6.0 reversing camera off
+00:03:41 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:42 aa-start: announcing wireless Android Auto now
+00:03:42 aa-bt      0 MMI clock 00:03:42 at 0 s of this log
+00:03:42 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:03:49 aa-bt      7 service request failed: HFPGW
+00:03:53 aa-bt     11 service request failed: HFPGW
+00:03:57 aa-bt     15 service request failed: HFPGW
+00:00:30 aa-start: the MMI started
+00:00:30 aa-hu      0.1 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:00:35 aa-hu      4.4 screen: layer 90 ready
+00:00:35 aa-hu      4.7 === session 1: waiting for the phone ===
+00:00:36 aa-hu      5.7 reversing camera off
+00:00:29 aa-start: the MMI started
+00:01:04 aa-hu      0.0 MMI clock 00:01:04 at the start of this log
+00:01:04 aa-hu      0.1 film: 80 KB a picture
+00:01:34 aa-hu     29.6 screen: layer 90 ready
+00:01:41 aa-hu     37.0 === session 1: waiting for the phone ===
+00:01:42 aa-hu     38.1 reversing camera off
+00:03:21 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:22 aa-start: announcing wireless Android Auto now
+00:03:22 aa-bt      0 MMI clock 00:03:22 at 0 s of this log
+00:03:22 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:16 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.0 film: 80 KB a picture
+00:00:34 aa-hu      4.9 screen: layer 90 ready
+00:00:35 aa-hu      5.4 === session 1: waiting for the phone ===
+00:00:36 aa-hu      6.9 reversing camera off
+00:01:54 aa-hu     84.5 screen: we were stuck for some seconds, Audi's menu was brought back
+00:03:44 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:46 aa-start: announcing wireless Android Auto now
+00:03:46 aa-bt      0 MMI clock 00:03:46 at 0 s of this log
+00:03:46 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:13:50 aa-bt    604 RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
+00:00:18 aa-start: the MMI started
+00:00:31 aa-hu      0.0 MMI clock 00:00:31 at the start of this log
+00:00:31 aa-hu      0.0 film: 80 KB a picture
+00:00:51 aa-hu     20.8 screen: layer 90 ready
+00:00:52 aa-hu     21.8 === session 1: waiting for the phone ===
+00:00:53 aa-hu     22.8 reversing camera on
+00:01:09 aa-hu     38.2 reversing camera off
+00:03:30 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:32 aa-start: announcing wireless Android Auto now
+00:03:32 aa-bt      0 MMI clock 00:03:32 at 0 s of this log
+00:03:32 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:11:40 aa-hu    669.1 reversing camera on
+00:12:35 aa-hu    724.4 reversing camera off
+00:13:37 aa-bt    605 RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
+00:00:28 aa-start: the MMI started
+00:00:41 aa-hu      0.0 MMI clock 00:00:41 at the start of this log
+00:00:41 aa-hu      0.0 film: 80 KB a picture
+00:00:46 aa-hu      4.8 screen: layer 90 ready
+00:00:47 aa-hu      5.4 === session 1: waiting for the phone ===
+00:00:48 aa-hu      6.4 reversing camera off
+00:00:16 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:01:11 aa-hu     41.6 screen: layer 90 ready
+00:01:12 aa-hu     42.3 === session 1: waiting for the phone ===
+00:01:13 aa-hu     43.4 reversing camera on
+00:02:41 aa-hu    131.6 reversing camera off
+00:03:28 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:29 aa-start: announcing wireless Android Auto now
+00:03:29 aa-bt      0 MMI clock 00:03:29 at 0 s of this log
+00:03:29 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:05:50 aa-hu    320.7 reversing camera on
+00:06:19 aa-hu    349.5 reversing camera off
+00:13:33 aa-bt    604 RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
+00:00:27 aa-start: the MMI started
+00:00:28 aa-hu      0.0 MMI clock 00:00:28 at the start of this log
+00:00:28 aa-hu      0.1 film: 80 KB a picture
+00:00:32 aa-hu      4.3 screen: layer 90 ready
+00:00:33 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:34 aa-hu      5.6 reversing camera off
+00:03:35 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:36 aa-start: announcing wireless Android Auto now
+00:03:36 aa-bt      0 MMI clock 00:03:36 at 0 s of this log
+00:03:36 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:04:59 aa-hu    271.4 reversing camera on
+00:05:31 aa-hu    302.8 reversing camera off
+00:13:37 aa-bt    601 RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
+00:00:29 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.1 film: 80 KB a picture
+00:00:34 aa-hu      4.3 screen: layer 90 ready
+00:00:34 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:35 aa-hu      5.6 reversing camera off
+00:03:34 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:36 aa-start: announcing wireless Android Auto now
+00:03:36 aa-bt      0 MMI clock 00:03:36 at 0 s of this log
+00:03:36 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:00:28 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.1 film: 80 KB a picture
+00:00:33 aa-hu      4.3 screen: layer 90 ready
+00:00:33 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:34 aa-hu      5.6 reversing camera off
+00:03:42 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:44 aa-start: announcing wireless Android Auto now
+00:03:44 aa-bt      0 MMI clock 00:03:44 at 0 s of this log
+00:03:44 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:03:44 aa-bt      0 TEST: SPPCRD only, BTHS is not opened (file aa-bt-sppcrd)
+00:03:44 aa-bt      0 Bluetooth services (RESULT: list): RESP AABT:3 BSS_GAP_SupportedServicesGet enable_list={ BSS_G
+00:00:15 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.1 film: 80 KB a picture
+00:00:33 aa-hu      4.4 screen: layer 90 ready
+00:00:33 aa-hu      4.7 === session 1: waiting for the phone ===
+00:00:34 aa-hu      5.8 reversing camera off
+00:02:00 aa-hu     91.6 reversing camera on
+00:03:27 aa-hu    178.2 reversing camera off
+00:03:47 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:47 aa-start: announcing wireless Android Auto now
+00:03:48 aa-bt      0 MMI clock 00:03:48 at 0 s of this log
+00:03:48 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:03:48 aa-bt      0 TEST: SPPCRD only, BTHS is not opened (file aa-bt-sppcrd)
+00:03:48 aa-bt      0 Bluetooth services (RESULT: list): RESP AABT:3 BSS_GAP_SupportedServicesGet enable_list={ BSS_G
+00:00:29 aa-start: the MMI started
+00:00:30 aa-hu      0.0 MMI clock 00:00:30 at the start of this log
+00:00:30 aa-hu      0.1 film: 80 KB a picture
+00:00:36 aa-hu      6.0 screen: layer 90 ready
+00:00:36 aa-hu      6.3 === session 1: waiting for the phone ===
+00:00:37 aa-hu      7.3 reversing camera off
+00:00:16 aa-start: the MMI started
+00:00:29 aa-hu      0.0 MMI clock 00:00:29 at the start of this log
+00:00:29 aa-hu      0.0 film: 80 KB a picture
+00:00:33 aa-hu      4.2 screen: layer 90 ready
+00:00:33 aa-hu      4.6 === session 1: waiting for the phone ===
+00:00:34 aa-hu      5.6 reversing camera off
+00:03:47 aa-start: the MMI has settled, wireless Android Auto may connect now
+00:03:48 aa-start: announcing wireless Android Auto now
+00:03:48 aa-bt      0 MMI clock 00:03:48 at 0 s of this log
+00:03:48 aa-bt      0 RESULT: ANNOUNCED. The car now offers Android Auto over Bluetooth
+00:03:48 aa-bt      0 Bluetooth services (RESULT: list): RESP AABT:3 BSS_GAP_SupportedServicesGet enable_list={ BSS_G
+00:09:20 aa-hu    531.1 reversing camera on
+00:10:35 aa-hu    606.1 reversing camera off
+00:13:51 aa-bt    603 RESULT: BTHS never opened in 10 minutes: no wireless Android Auto this time (see TESTERS.md, wireless)
